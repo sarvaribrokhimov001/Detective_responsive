@@ -1,0 +1,92 @@
+.stages {
+    width: 1700px;
+    height: 900px;
+    margin: auto;
+    background-color: #E5E5E5;
+    padding-top: 100px;
+    // display: flex;  
+
+    &_title {
+        width: 503px;
+        height: 168px;
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 84px;
+        line-height: 100%;
+        color: #142251;
+        margin: 0px 30px;
+    }
+
+    &_cards {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 50px;
+    }
+
+    &_card {
+        width: 454px;
+        height: 164px;
+        border-radius: 10px;
+        border: 1px solid #989EB1;
+        margin: 0px 30px;
+    }
+
+    &_icon_num {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &_icon {
+        font-size: 30px;
+        margin: 20px;
+    }
+
+    &_num {
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 100%;
+        color: #989EB1;
+        margin: 10px;
+    }
+
+    &_text {
+        font-family: 'Gilroy';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 120%;
+        color: #989EB1;
+        margin: 20px;
+    }
+
+    &_icon_2 {
+        width: 48px;
+        height: 48px;
+        margin: 20px;
+    }
+
+    &_image {
+        position: relative;
+    }
+
+    &_img {
+        width: 1200px;
+        height: 900px;
+        position: absolute;
+        bottom: -120px;
+        left: 460px;
+    }       
+}
+
+
+@media only screen and (max-width:500px) {
+    .stages {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+    }
+}
